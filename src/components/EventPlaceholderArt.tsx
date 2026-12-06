@@ -9,9 +9,12 @@ interface EventPlaceholderArtProps {
   compact?: boolean;
 }
 
+const FALLBACK_EXTS = ['.jpg', '.jpeg', '.png', '.webp'];
+
 /**
  * Displays the real event photograph from public/images/journey/ when present,
- * and falls back cleanly to a replaceable visual slot if no file is added yet.
+ * automatically trying common extensions (.jpg, .jpeg, .png, .webp) before
+ * falling back cleanly to a replaceable visual slot.
  */
 export const EventPlaceholderArt: React.FC<EventPlaceholderArtProps> = ({
   type,
@@ -19,16 +22,27 @@ export const EventPlaceholderArt: React.FC<EventPlaceholderArtProps> = ({
   image,
   compact = false,
 }) => {
-  const [imgFailed, setImgFailed] = useState(false);
+  const [attemptIdx, setAttemptIdx] = useState(0);
 
-  if (image && !imgFailed) {
+  const candidates = React.useMemo(() => {
+    if (!image) return [];
+    const base = image.replace(/\.(jpe?g|png|webp)$/i, '');
+    const list = [image, ...FALLBACK_EXTS.map((ext) => `${base}${ext}`)];
+    return Array.from(new Set(list));
+  }, [image]);
+
+  React.useEffect(() => {
+    setAttemptIdx(0);
+  }, [image]);
+
+  if (image && attemptIdx < candidates.length) {
     return (
       <img
-        src={image}
+        src={candidates[attemptIdx]}
         alt={title}
         loading="lazy"
         decoding="async"
-        onError={() => setImgFailed(true)}
+        onError={() => setAttemptIdx((i) => i + 1)}
         className="h-full w-full object-cover object-center"
       />
     );

@@ -13,7 +13,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['Flagship', 'Symposium', 'CSBS'],
     accent: 'amber',
     placeholderType: 'innov8',
-    image: '/images/journey/innov8-25.jpg',
+    image: '/images/journey/innov8-25.jpeg',
     photoCaption: "INNOV8'25 Symposium — Main stage & prize distribution highlights.",
   },
   {
@@ -59,7 +59,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['Figma', 'UI/UX', 'Design Thinking'],
     accent: 'indigo',
     placeholderType: 'mockit',
-    image: '/images/journey/mockit-hackathon.jpg',
+    image: '/images/journey/mockit-hackathon.jpeg',
     photoCaption: 'MOCKIT Figma Hackathon — UI/UX design workshops & student prototypes.',
   },
   {
@@ -74,7 +74,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['6 Tracks', 'Flagship', 'Symposium'],
     accent: 'amber',
     placeholderType: 'innov8',
-    image: '/images/journey/innov8-26.jpg',
+    image: '/images/journey/innov8-26.jpeg',
     photoCaption: "INNOV8'26 Symposium — Flagship technical and business tracks.",
   },
 ];
