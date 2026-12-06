@@ -8,9 +8,7 @@ import { SymposiumTracks } from './components/SymposiumTracks';
 import { SarAsellShowcase } from './components/SarAsellShowcase';
 import { FintechCalculator } from './components/FintechCalculator';
 import { Leadership } from './components/Leadership';
-import { Resources } from './components/Resources';
 import { Footer } from './components/Footer';
-import { JoinModal } from './components/JoinModal';
 import { LoadingScreen } from './components/LoadingScreen';
 import { CODEMERCE_LOGO_URL, SARANATHAN_CAMPUS_URL } from './components/Logo';
 import { useInitialLoader } from './hooks/useInitialLoader';
@@ -20,7 +18,6 @@ import { TIMELINE_EVENTS } from './data/events';
 export const App: React.FC = () => {
   const [lightboxEvents, setLightboxEvents] = useState<TimelineEvent[]>(TIMELINE_EVENTS);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
-  const [joinOpen, setJoinOpen] = useState(false);
 
   const criticalAssets = useMemo(
     () => [CODEMERCE_LOGO_URL, SARANATHAN_CAMPUS_URL],
@@ -33,7 +30,7 @@ export const App: React.FC = () => {
       <LoadingScreen visible={isLoading} />
 
       <div className="bg-porcelain-grid min-h-screen overflow-x-hidden text-[#111C43]">
-        <Navbar onOpenJoin={() => setJoinOpen(true)} />
+        <Navbar />
 
         <main>
           <Hero />
@@ -72,7 +69,6 @@ export const App: React.FC = () => {
           </section>
 
           <Leadership />
-          <Resources />
         </main>
 
         <Footer />
@@ -83,8 +79,6 @@ export const App: React.FC = () => {
           onClose={() => setLightboxIndex(null)}
           onNavigate={(idx) => setLightboxIndex(idx)}
         />
-
-        <JoinModal open={joinOpen} onClose={() => setJoinOpen(false)} />
       </div>
     </MotionConfig>
   );

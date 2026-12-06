@@ -53,7 +53,6 @@ export const Footer: React.FC = () => {
                 <a href="#timeline" className="hover:text-white">Event History</a>
                 <a href="#products" className="hover:text-white">SARASELL &amp; FinTech</a>
                 <a href="#leadership" className="hover:text-white">Leadership</a>
-                <a href="#resources" className="hover:text-white">Resources Hub</a>
               </nav>
             </div>
 

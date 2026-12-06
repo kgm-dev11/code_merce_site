@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Users, Trophy, ShieldCheck, Lightbulb } from 'lucide-react';
+import { Users, Trophy, Lightbulb } from 'lucide-react';
 
 interface MetricCardData {
   id: string;
@@ -20,7 +20,7 @@ export const Metrics: React.FC = () => {
 
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReduced) {
-      setCounts({ members: 450, tracks: 6, pct: 100 });
+      setCounts({ members: 60, tracks: 6, pct: 100 });
       return;
     }
 
@@ -30,7 +30,7 @@ export const Metrics: React.FC = () => {
       frame += 1;
       const progress = Math.min(frame / totalFrames, 1);
       setCounts({
-        members: Math.round(450 * progress),
+        members: Math.round(60 * progress),
         tracks: Math.max(1, Math.round(6 * progress)),
         pct: Math.round(100 * progress),
       });
@@ -56,13 +56,6 @@ export const Metrics: React.FC = () => {
       iconTone: 'bg-emerald-50 border-emerald-200/80',
     },
     {
-      id: 'curriculum',
-      value: 'TCS CSBS',
-      caption: 'Aligned Curriculum',
-      icon: <ShieldCheck className="h-5 w-5 text-[#4035D8]" />,
-      iconTone: 'bg-indigo-50 border-indigo-200/80',
-    },
-    {
       id: 'innovations',
       value: `${counts.pct}%`,
       caption: 'Student-Driven Innovations',
@@ -81,11 +74,11 @@ export const Metrics: React.FC = () => {
       aria-label="CODEMERCE Achievement Metrics"
       className="relative z-20 rounded-2xl border border-indigo-200/70 bg-white/88 p-3 shadow-[0_16px_42px_rgba(17,28,67,0.08)] backdrop-blur-md sm:px-5 sm:py-4"
     >
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-indigo-100">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-indigo-100">
         {items.map((item) => (
           <div
             key={item.id}
-            className="flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-[#F5F7FC]/75 sm:p-2.5 lg:px-5"
+            className="flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-[#F5F7FC]/75 sm:justify-center sm:p-2.5 lg:px-6"
           >
             <div
               className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border ${item.iconTone}`}

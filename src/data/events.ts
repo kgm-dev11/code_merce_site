@@ -43,34 +43,4 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     placeholderType: 'innov8',
     photoCaption: "Placeholder: Replace with authentic INNOV8'26 main stage & prize distribution photograph.",
   },
-  {
-    id: 'fintech-bootcamp',
-    number: '04',
-    title: 'FinTech & Quant Analytics Lab',
-    year: '2025',
-    devDescription:
-      'Hands-on workshop covering ledger invariants, Python financial time-series modeling, and payment API architecture.',
-    bizDescription:
-      'Applied financial literacy and quantitative valuation bootcamp bridging TCS CSBS finance courses with real-world FinTech case studies.',
-    tags: ['FinTech', 'Python', 'Quantitative'],
-    accent: 'emerald',
-    placeholderType: 'fintech',
-    photoCaption: 'Placeholder: Replace with authentic FinTech & Quant Analytics workshop photograph.',
-    extra: true,
-  },
-  {
-    id: 'tcs-csbs-connect',
-    number: '05',
-    title: 'TCS CSBS Industry Connect',
-    year: '2024',
-    devDescription:
-      'Department orientation & curriculum roadmap session aligning software engineering fundamentals with enterprise systems.',
-    bizDescription:
-      'Foundational cohort onboarding introducing CSBS students to product management, business systems, and student-led innovation.',
-    tags: ['TCS CSBS', 'Orientation', 'Mentorship'],
-    accent: 'indigo',
-    placeholderType: 'orientation',
-    photoCaption: 'Placeholder: Replace with authentic CSBS Department Industry Connect photograph.',
-    extra: true,
-  },
 ];

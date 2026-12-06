@@ -1,20 +1,15 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, X, ChevronDown, ArrowRight } from 'lucide-react';
+import { Menu, X, ChevronDown } from 'lucide-react';
 import { Logo } from './Logo';
-
-interface NavbarProps {
-  onOpenJoin: () => void;
-}
 
 const NAV_LINKS = [
   { label: 'Events', href: '#events', hasDropdown: true },
   { label: 'Products', href: '#products' },
-  { label: 'Resources', href: '#resources' },
   { label: 'About', href: '#leadership' },
 ];
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenJoin }) => {
+export const Navbar: React.FC = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const toggleBtnRef = useRef<HTMLButtonElement>(null);
 
@@ -87,33 +82,22 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoin }) => {
             </div>
           </div>
 
-          {/* Right: Balanced Desktop Navigation + Join Us CTA */}
-          <div className="hidden lg:flex items-center gap-2">
-            <nav
-              className="flex items-center gap-1.5 text-sm font-medium text-[#687386]"
-              aria-label="Primary Navigation"
-            >
-              {NAV_LINKS.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="inline-flex items-center gap-1 rounded-lg px-3.5 py-2 transition-colors hover:bg-slate-100 hover:text-[#111C43]"
-                >
-                  <span>{link.label}</span>
-                  {link.hasDropdown && <ChevronDown className="h-3.5 w-3.5 opacity-60" />}
-                </a>
-              ))}
-            </nav>
-
-            <button
-              type="button"
-              onClick={onOpenJoin}
-              className="ml-3 inline-flex items-center gap-1.5 rounded-full bg-[#4035D8] px-5 py-2.5 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4035D8] focus-visible:ring-offset-2"
-            >
-              <span>Join Us</span>
-              <ArrowRight className="h-3.5 w-3.5" />
-            </button>
-          </div>
+          {/* Right: Balanced Desktop Navigation */}
+          <nav
+            className="hidden lg:flex items-center gap-1.5 text-sm font-medium text-[#687386]"
+            aria-label="Primary Navigation"
+          >
+            {NAV_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="inline-flex items-center gap-1 rounded-lg px-3.5 py-2 transition-colors hover:bg-slate-100 hover:text-[#111C43]"
+              >
+                <span>{link.label}</span>
+                {link.hasDropdown && <ChevronDown className="h-3.5 w-3.5 opacity-60" />}
+              </a>
+            ))}
+          </nav>
 
           {/* Mobile Hamburger / Close Toggle Button */}
           <div className="flex items-center lg:hidden">
@@ -189,18 +173,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoin }) => {
                     </a>
                   ))}
                 </nav>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    closeMenu();
-                    onOpenJoin();
-                  }}
-                  className="mt-6 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#4035D8] py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-indigo-700"
-                >
-                  <span>Join Us</span>
-                  <ArrowRight className="h-4 w-4" />
-                </button>
               </div>
 
               <div className="mt-6 border-t border-slate-200 pt-4 text-xs text-[#687386]">
