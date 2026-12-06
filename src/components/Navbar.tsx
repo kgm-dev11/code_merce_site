@@ -139,13 +139,20 @@ export const Navbar: React.FC = () => {
             >
               <Logo size="navbar" />
             </a>
-            <div className="hidden md:flex flex-col border-l border-slate-200 pl-3.5 leading-tight">
-              <span className="text-xs font-semibold text-[#111C43]">
-                Saranathan College of Engineering
-              </span>
-              <span className="font-mono text-[11px] font-medium text-[#079B70]">
-                Dept. of CSBS
-              </span>
+            <div className="hidden md:flex items-center gap-3.5">
+              <span
+                className="h-9 w-px bg-gradient-to-b from-transparent via-slate-300 to-transparent"
+                aria-hidden="true"
+              />
+              <div className="flex flex-col leading-tight">
+                <span className="font-display text-sm font-bold tracking-tight text-[#111C43] xl:text-[15px]">
+                  Saranathan College of Engineering
+                </span>
+                <span className="mt-0.5 inline-flex w-fit items-center gap-1.5 rounded-full border border-emerald-200/80 bg-emerald-50/85 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-[#079B70]">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#079B70]" />
+                  <span>Dept. of CSBS</span>
+                </span>
+              </div>
             </div>
           </div>
 
