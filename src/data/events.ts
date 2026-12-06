@@ -28,7 +28,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['React', 'Node.js', 'Campus Commerce'],
     accent: 'emerald',
     placeholderType: 'sarasell',
-    image: '/images/journey/sarasell-launch.jpg',
+    image: '/images/journey/sarasell-launch.webp',
     photoCaption: 'SARASELL Launch — Student development team & campus marketplace release.',
   },
   {
