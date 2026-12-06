@@ -1,0 +1,88 @@
+import { SymposiumTrack } from '../types';
+
+export const SYMPOSIUM_TRACKS: SymposiumTrack[] = [
+  {
+    id: 'prompt2product',
+    title: 'Prompt2Product',
+    iconName: 'bot',
+    devSummary: 'Generative AI and rapid full-stack product prototyping.',
+    bizSummary: 'AI-driven product discovery, rapid MVP & GTM validation.',
+    category: 'Generative AI',
+    teamSize: '2–3 Members',
+    rubric: [
+      'AI Integration & Prompt Engineering (35%)',
+      'Working Prototype Execution (35%)',
+      'Product Viability & UX (30%)',
+    ],
+  },
+  {
+    id: 'paper-presentation',
+    title: 'Paper Presentation',
+    iconName: 'file-text',
+    devSummary: 'Applied research in FinTech, AI in Banking, & Analytics.',
+    bizSummary: 'FinTech, digital banking strategy & business analytics.',
+    category: 'Applied Research',
+    teamSize: '1–2 Members',
+    rubric: [
+      'Technical Methodology & Rigor (40%)',
+      'FinTech / Business Relevance (35%)',
+      'Defense & Slide Clarity (25%)',
+    ],
+  },
+  {
+    id: 'bug-hunt',
+    title: 'Bug Hunt',
+    iconName: 'bug',
+    devSummary: 'Code debugging, syntax optimization, and efficiency.',
+    bizSummary: 'SLA reliability, incident resolution & cost optimization.',
+    category: 'Algorithms & Code',
+    teamSize: '1–2 Members',
+    rubric: [
+      'Test Cases Passed (50%)',
+      'Time & Space Optimization (30%)',
+      'Patching Speed (20%)',
+    ],
+  },
+  {
+    id: 'shark-tank',
+    title: 'Shark Tank',
+    iconName: 'trending-up',
+    devSummary: 'Technical moat, scalable architecture & product pitch.',
+    bizSummary: 'Startup pitching, business models, and unit economics.',
+    category: 'Venture Pitch',
+    teamSize: '2–4 Members',
+    rubric: [
+      'Market Opportunity & Problem (30%)',
+      'Financials & Unit Economics (40%)',
+      'Founder Pitch & Defense (30%)',
+    ],
+  },
+  {
+    id: 'ipl-auction',
+    title: 'IPL Auction',
+    iconName: 'gavel',
+    devSummary: 'Quantitative analytics, KPI scoring & constraint solver.',
+    bizSummary: 'Quantitative analytics, risk management & strategic bidding.',
+    category: 'Data & Strategy',
+    teamSize: '3–4 Members',
+    rubric: [
+      'Squad Balance & Budget Discipline (40%)',
+      'Analytics-Backed Bidding (35%)',
+      'Auction Table Strategy (25%)',
+    ],
+  },
+  {
+    id: 'crime-mystery',
+    title: 'Crime Mystery',
+    iconName: 'search',
+    devSummary: 'Logical deduction, cryptography & algorithmic solving.',
+    bizSummary: 'Forensic risk audit, anomaly detection & root-cause.',
+    category: 'Logic & Crypto',
+    teamSize: '2–3 Members',
+    rubric: [
+      'Deduction Accuracy (50%)',
+      'Evidence Trail Justification (30%)',
+      'Completion Time (20%)',
+    ],
+  },
+];
