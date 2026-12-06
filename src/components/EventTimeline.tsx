@@ -310,26 +310,28 @@ export const EventTimeline: React.FC<EventTimelineProps> = ({
           </div>
         </div>
 
-        {/* View More Events Button */}
-        <div className="mt-10 flex justify-center">
-          <button
-            type="button"
-            onClick={() => setShowMore((prev) => !prev)}
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#4035D8] px-6 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-indigo-700 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4035D8] focus-visible:ring-offset-2 sm:text-sm"
-          >
-            {showMore ? (
-              <>
-                <span>Show Core Milestones</span>
-                <ChevronUp className="h-4 w-4" />
-              </>
-            ) : (
-              <>
-                <span>View More Events</span>
-                <ArrowRight className="h-4 w-4" />
-              </>
-            )}
-          </button>
-        </div>
+        {/* View More Events Button (shown only if extra events exist) */}
+        {TIMELINE_EVENTS.some((e) => e.extra) && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowMore((prev) => !prev)}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#4035D8] px-6 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-indigo-700 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4035D8] focus-visible:ring-offset-2 sm:text-sm"
+            >
+              {showMore ? (
+                <>
+                  <span>Show Core Milestones</span>
+                  <ChevronUp className="h-4 w-4" />
+                </>
+              ) : (
+                <>
+                  <span>View More Events</span>
+                  <ArrowRight className="h-4 w-4" />
+                </>
+              )}
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );

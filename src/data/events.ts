@@ -2,8 +2,22 @@ import { TimelineEvent } from '../types';
 
 export const TIMELINE_EVENTS: TimelineEvent[] = [
   {
-    id: 'sarasell-launch',
+    id: 'innov8-25-symposium',
     number: '01',
+    title: "INNOV8'25 Symposium",
+    year: '2025',
+    devDescription:
+      'Flagship technical & business symposium featuring Prompt2Product, Bug Hunt, Crime Mystery, and strategic competition tracks.',
+    bizDescription:
+      'Flagship symposium uniting students across competitive tracks including Shark Tank pitches, IPL Auction analytics, and FinTech research.',
+    tags: ['Flagship', 'Symposium', 'CSBS'],
+    accent: 'amber',
+    placeholderType: 'innov8',
+    photoCaption: "Placeholder: Replace with authentic INNOV8'25 main stage & prize distribution photograph.",
+  },
+  {
+    id: 'sarasell-launch',
+    number: '02',
     title: 'SARASELL Launch',
     year: '2025',
     devDescription:
@@ -17,7 +31,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
   },
   {
     id: 'linkedin-learning-session',
-    number: '02',
+    number: '03',
     title: 'LinkedIn Learning Session',
     year: '2025',
     devDescription:
@@ -32,7 +46,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
   },
   {
     id: 'mockit-hackathon',
-    number: '03',
+    number: '04',
     title: 'MOCKIT Figma Hackathon',
     year: '2025',
     devDescription:
@@ -46,7 +60,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
   },
   {
     id: 'innov8-symposium',
-    number: '04',
+    number: '05',
     title: "INNOV8'26 Symposium",
     year: '2026',
     devDescription:
@@ -57,35 +71,5 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     accent: 'amber',
     placeholderType: 'innov8',
     photoCaption: "Placeholder: Replace with authentic INNOV8'26 main stage & prize distribution photograph.",
-  },
-  {
-    id: 'fintech-bootcamp',
-    number: '05',
-    title: 'FinTech & Quant Analytics Lab',
-    year: '2025',
-    devDescription:
-      'Hands-on workshop covering ledger invariants, Python financial time-series modeling, and payment API architecture.',
-    bizDescription:
-      'Applied financial literacy and quantitative valuation bootcamp bridging finance courses with real-world FinTech case studies.',
-    tags: ['FinTech', 'Python', 'Quantitative'],
-    accent: 'emerald',
-    placeholderType: 'fintech',
-    photoCaption: 'Placeholder: Replace with authentic FinTech & Quant Analytics workshop photograph.',
-    extra: true,
-  },
-  {
-    id: 'tcs-csbs-connect',
-    number: '06',
-    title: 'CSBS Industry Connect',
-    year: '2024',
-    devDescription:
-      'Department orientation & curriculum roadmap session aligning software engineering fundamentals with enterprise systems.',
-    bizDescription:
-      'Foundational cohort onboarding introducing CSBS students to product management, business systems, and student-led innovation.',
-    tags: ['CSBS', 'Orientation', 'Mentorship'],
-    accent: 'indigo',
-    placeholderType: 'orientation',
-    photoCaption: 'Placeholder: Replace with authentic CSBS Department Industry Connect photograph.',
-    extra: true,
   },
 ];
