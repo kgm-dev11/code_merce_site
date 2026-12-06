@@ -6,7 +6,6 @@ import { EventTimeline } from './components/EventTimeline';
 import { EventLightbox } from './components/EventLightbox';
 import { SymposiumTracks } from './components/SymposiumTracks';
 import { SarAsellShowcase } from './components/SarAsellShowcase';
-import { FintechCalculator } from './components/FintechCalculator';
 import { Leadership } from './components/Leadership';
 import { Footer } from './components/Footer';
 import { LoadingScreen } from './components/LoadingScreen';
@@ -44,27 +43,22 @@ export const App: React.FC = () => {
 
           <SymposiumTracks />
 
-          {/* Student Innovations & Tools */}
+          {/* Student Innovations & Tools — Featured Product: SARASELL */}
           <section id="products" className="scroll-mt-24 bg-[#F5F7FC] py-16 sm:py-24">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-              <div className="mb-10 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
-                <div>
-                  <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#079B70]">
-                    Campus Products &amp; FinTech Sandbox
-                  </span>
-                  <h2 className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#111C43] sm:text-4xl">
-                    Student Innovations &amp; Tools
-                  </h2>
-                </div>
-                <span className="font-mono text-xs font-medium text-[#687386]">
-                  Full-Stack Engineering &amp; Financial Modeling
+              <div className="mb-10 max-w-2xl">
+                <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#079B70]">
+                  CAMPUS PRODUCTS &amp; STUDENT INNOVATION
                 </span>
+                <h2 className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#111C43] sm:text-4xl">
+                  Student Innovations &amp; Tools
+                </h2>
+                <p className="mt-2 text-sm text-[#687386] sm:text-base">
+                  Flagship student-built software engineered inside CSBS to solve real campus needs.
+                </p>
               </div>
 
-              <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-                <SarAsellShowcase />
-                <FintechCalculator />
-              </div>
+              <SarAsellShowcase />
             </div>
           </section>
 

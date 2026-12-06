@@ -7,7 +7,7 @@ export interface TimelineEvent {
   bizDescription: string;
   tags: string[];
   accent: 'indigo' | 'emerald' | 'amber';
-  placeholderType: 'sarasell' | 'mockit' | 'innov8' | 'fintech' | 'orientation';
+  placeholderType: 'sarasell' | 'linkedin' | 'mockit' | 'innov8' | 'fintech' | 'orientation';
   photoCaption: string;
   extra?: boolean;
 }
@@ -23,10 +23,13 @@ export interface SymposiumTrack {
   rubric: string[];
 }
 
-export interface LeaderMember {
+export interface FacultyMember {
+  id: string;
   name: string;
-  role: string;
-  focus: string;
+  qualification: string;
+  designation: string;
+  department: string;
+  email: string;
+  photo: string;
   initials: string;
-  tone: 'indigo' | 'emerald' | 'amber';
 }

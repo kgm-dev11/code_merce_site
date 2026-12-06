@@ -28,6 +28,12 @@ export const EventPlaceholderArt: React.FC<EventPlaceholderArtProps> = ({
       secondary: '#4F46E5',
       label: 'SARASELL Launch · Photo Slot',
     },
+    linkedin: {
+      bg: 'from-blue-50 via-white to-indigo-50',
+      accent: '#2563EB',
+      secondary: '#4035D8',
+      label: 'LinkedIn Session · Photo Slot',
+    },
     mockit: {
       bg: 'from-indigo-50 via-white to-amber-50',
       accent: '#4F46E5',

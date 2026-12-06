@@ -22,7 +22,7 @@ export const HeroActions: React.FC = () => {
       </a>
 
       <a
-        href="https://www.instagram.com/"
+        href="https://www.instagram.com/codemerce_/"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 rounded-full border border-slate-300/90 bg-white/95 px-6 py-3 text-sm font-semibold text-[#111C43] shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#4035D8]/45 hover:bg-white hover:shadow-md active:translate-y-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4035D8] focus-visible:ring-offset-2 sm:w-auto"
