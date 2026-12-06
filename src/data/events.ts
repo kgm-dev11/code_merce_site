@@ -13,7 +13,8 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['Flagship', 'Symposium', 'CSBS'],
     accent: 'amber',
     placeholderType: 'innov8',
-    photoCaption: "Placeholder: Replace with authentic INNOV8'25 main stage & prize distribution photograph.",
+    image: '/images/journey/innov8-25.jpg',
+    photoCaption: "INNOV8'25 Symposium — Main stage & prize distribution highlights.",
   },
   {
     id: 'sarasell-launch',
@@ -27,7 +28,8 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['React', 'Node.js', 'Campus Commerce'],
     accent: 'emerald',
     placeholderType: 'sarasell',
-    photoCaption: 'Placeholder: Replace with authentic SARASELL student development team launch photograph.',
+    image: '/images/journey/sarasell-launch.jpg',
+    photoCaption: 'SARASELL Launch — Student development team & campus marketplace release.',
   },
   {
     id: 'linkedin-learning-session',
@@ -41,6 +43,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['LinkedIn', 'Professional Networking', 'Career Development', 'Live Demonstration'],
     accent: 'indigo',
     placeholderType: 'linkedin',
+    image: '/images/journey/linkedin-session.jpg',
     photoCaption:
       'Student Learning Session — A live demonstration introducing students to LinkedIn profile optimization, professional networking, and career opportunities.',
   },
@@ -56,7 +59,8 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['Figma', 'UI/UX', 'Design Thinking'],
     accent: 'indigo',
     placeholderType: 'mockit',
-    photoCaption: 'Placeholder: Replace with authentic MOCKIT Figma Hackathon workshop & submission photograph.',
+    image: '/images/journey/mockit-hackathon.jpg',
+    photoCaption: 'MOCKIT Figma Hackathon — UI/UX design workshops & student prototypes.',
   },
   {
     id: 'innov8-symposium',
@@ -70,6 +74,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     tags: ['6 Tracks', 'Flagship', 'Symposium'],
     accent: 'amber',
     placeholderType: 'innov8',
-    photoCaption: "Placeholder: Replace with authentic INNOV8'26 main stage & prize distribution photograph.",
+    image: '/images/journey/innov8-26.jpg',
+    photoCaption: "INNOV8'26 Symposium — Flagship technical and business tracks.",
   },
 ];

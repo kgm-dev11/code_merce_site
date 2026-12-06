@@ -257,6 +257,7 @@ export const EventTimeline: React.FC<EventTimelineProps> = ({
                             <EventPlaceholderArt
                               type={ev.placeholderType}
                               title={ev.title}
+                              image={ev.image}
                               compact
                             />
                           </div>

@@ -8,6 +8,7 @@ export interface TimelineEvent {
   tags: string[];
   accent: 'indigo' | 'emerald' | 'amber';
   placeholderType: 'sarasell' | 'linkedin' | 'mockit' | 'innov8' | 'fintech' | 'orientation';
+  image?: string;
   photoCaption: string;
   extra?: boolean;
 }

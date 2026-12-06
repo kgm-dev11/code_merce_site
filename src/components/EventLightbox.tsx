@@ -110,6 +110,7 @@ export const EventLightbox: React.FC<EventLightboxProps> = ({
               <EventPlaceholderArt
                 type={currentEvent.placeholderType}
                 title={currentEvent.title}
+                image={currentEvent.image}
               />
             </div>
 

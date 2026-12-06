@@ -1,23 +1,38 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ImageIcon } from 'lucide-react';
 import { TimelineEvent } from '../types';
 
 interface EventPlaceholderArtProps {
   type: TimelineEvent['placeholderType'];
   title: string;
+  image?: string;
   compact?: boolean;
 }
 
 /**
- * Clean, clearly marked replaceable event photo placeholder.
- * Never fabricates actual photographs; displays an attractive architectural/UI scene
- * with a clear "Replaceable Event Photo" indicator until real photos are provided.
+ * Displays the real event photograph from public/images/journey/ when present,
+ * and falls back cleanly to a replaceable visual slot if no file is added yet.
  */
 export const EventPlaceholderArt: React.FC<EventPlaceholderArtProps> = ({
   type,
   title,
+  image,
   compact = false,
 }) => {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  if (image && !imgFailed) {
+    return (
+      <img
+        src={image}
+        alt={title}
+        loading="lazy"
+        decoding="async"
+        onError={() => setImgFailed(true)}
+        className="h-full w-full object-cover object-center"
+      />
+    );
+  }
   const palettes: Record<
     TimelineEvent['placeholderType'],
     { bg: string; accent: string; secondary: string; label: string }
