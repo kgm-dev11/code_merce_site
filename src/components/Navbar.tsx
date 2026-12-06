@@ -7,7 +7,6 @@ import {
   Sparkles,
   ShoppingBag,
   Users,
-  ArrowUpRight,
 } from 'lucide-react';
 import { Logo } from './Logo';
 
@@ -150,43 +149,31 @@ export const Navbar: React.FC = () => {
             </div>
           </div>
 
-          {/* Center/Right: Attractive Pill Navigation Bar (Laptop & Desktop) */}
-          <div className="hidden lg:flex items-center gap-3">
-            <nav
-              className="flex items-center gap-1 rounded-full border border-slate-200/90 bg-[#F5F7FC] p-1 shadow-2xs"
-              aria-label="Primary Navigation"
-            >
-              {NAV_LINKS.map((link) => {
-                const isActive = activeSection === link.id;
-                return (
-                  <a
-                    key={link.href}
-                    href={link.href}
-                    className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all xl:text-sm ${
-                      isActive
-                        ? 'bg-white text-[#4035D8] shadow-xs ring-1 ring-slate-200/70'
-                        : 'text-[#687386] hover:bg-white/70 hover:text-[#111C43]'
-                    }`}
-                  >
-                    <span className={isActive ? 'text-[#4035D8]' : 'text-[#687386]/80'}>
-                      {link.icon}
-                    </span>
-                    <span>{link.label}</span>
-                  </a>
-                );
-              })}
-            </nav>
-
-            <a
-              href="https://innov8-26.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#E11D48] to-[#BE123C] px-4 py-2 text-xs font-bold text-white shadow-[0_6px_16px_rgba(225,29,72,0.24)] transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_22px_rgba(225,29,72,0.34)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E11D48] focus-visible:ring-offset-2"
-            >
-              <span>INNOV8'26 Portal</span>
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </a>
-          </div>
+          {/* Right: Attractive Pill Navigation Bar (Laptop & Desktop) */}
+          <nav
+            className="hidden lg:flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-[#F5F7FC] p-1.5 shadow-xs"
+            aria-label="Primary Navigation"
+          >
+            {NAV_LINKS.map((link) => {
+              const isActive = activeSection === link.id;
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-all xl:px-5 ${
+                    isActive
+                      ? 'bg-white text-[#4035D8] shadow-xs ring-1 ring-slate-200/80'
+                      : 'text-[#687386] hover:bg-white/75 hover:text-[#111C43]'
+                  }`}
+                >
+                  <span className={isActive ? 'text-[#4035D8]' : 'text-[#687386]/80'}>
+                    {link.icon}
+                  </span>
+                  <span>{link.label}</span>
+                </a>
+              );
+            })}
+          </nav>
 
           {/* Mobile Menu Pill Button */}
           <div className="flex items-center lg:hidden">
@@ -292,26 +279,6 @@ export const Navbar: React.FC = () => {
                       );
                     })}
                   </nav>
-                </div>
-
-                {/* Featured Portal CTA inside Drawer */}
-                <div className="mt-6 rounded-2xl border border-rose-200 bg-gradient-to-br from-[#FFF5F8] to-white p-4">
-                  <div className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E11D48]">
-                    Flagship Symposium
-                  </div>
-                  <p className="mt-1 text-xs text-[#687386]">
-                    Explore tracks and register on the official INNOV8'26 portal.
-                  </p>
-                  <a
-                    href="https://innov8-26.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={closeMenu}
-                    className="mt-3 inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-full bg-gradient-to-r from-[#E11D48] to-[#BE123C] px-4 py-2.5 text-xs font-bold text-white shadow-sm"
-                  >
-                    <span>Visit INNOV8'26 Portal</span>
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </a>
                 </div>
               </div>
 
