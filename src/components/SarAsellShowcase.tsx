@@ -11,7 +11,6 @@ import {
   Sparkles,
   Cpu,
   Layers,
-  CheckCircle2,
   Maximize2,
   ChevronLeft,
   ChevronRight,
@@ -272,98 +271,7 @@ export const SarAsellShowcase: React.FC = () => {
       </div>
 
       {/* =====================================================
-          3. THE STORY BEHIND SARASELL (4-Stage Editorial Journey)
-      ====================================================== */}
-      <motion.div
-        initial={{ opacity: 0, y: 14 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.15 }}
-        transition={{ duration: 0.4 }}
-        className="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-xs sm:p-8"
-      >
-        <div className="max-w-2xl">
-          <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#4035D8]">
-            The Story Behind SARASELL
-          </span>
-          <h3 className="mt-1.5 font-display text-2xl font-extrabold tracking-tight text-[#111C43] sm:text-3xl">
-            From Campus Idea to a Growing Student Marketplace
-          </h3>
-        </div>
-
-        <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
-          {/* Stage 1: The Beginning */}
-          <div className="rounded-2xl border border-slate-200/80 bg-[#F5F7FC]/75 p-5">
-            <span className="font-mono text-[11px] font-bold text-[#4035D8]">01 // THE BEGINNING</span>
-            <h4 className="mt-2 font-display text-base font-bold text-[#111C43]">
-              Simple Campus Commerce
-            </h4>
-            <p className="mt-2 text-xs leading-relaxed text-[#687386] sm:text-sm">
-              SARASELL was launched inside the college to make buying and selling between students simple and useful.
-            </p>
-          </div>
-
-          {/* Stage 2: The Real Challenge */}
-          <div className="rounded-2xl border border-slate-200/80 bg-[#F5F7FC]/75 p-5">
-            <span className="font-mono text-[11px] font-bold text-[#D97706]">02 // THE REAL CHALLENGE</span>
-            <h4 className="mt-2 font-display text-base font-bold text-[#111C43]">
-              Driving Real Adoption
-            </h4>
-            <p className="mt-1.5 text-xs leading-relaxed text-[#687386]">
-              The challenge was not just building the platform—it was getting students to actually use it:
-            </p>
-            <ul className="mt-2 space-y-1 text-xs text-[#111C43]">
-              <li>• Monitored new user signups</li>
-              <li>• Made small UI improvements</li>
-              <li>• Worked through production logs</li>
-              <li>• Focused on student usefulness</li>
-            </ul>
-          </div>
-
-          {/* Stage 3: Growing Impact */}
-          <div className="rounded-2xl border border-slate-200/80 bg-[#F5F7FC]/75 p-5">
-            <span className="font-mono text-[11px] font-bold text-[#079B70]">03 // GROWING IMPACT</span>
-            <h4 className="mt-2 font-display text-base font-bold text-[#111C43]">
-              Campus-Wide Traction
-            </h4>
-            <ul className="mt-2.5 space-y-1.5 text-xs text-[#111C43]">
-              <li className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#079B70]" />
-                <span>480+ active users</span>
-              </li>
-              <li className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#079B70]" />
-                <span>180+ listed products</span>
-              </li>
-              <li className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#079B70]" />
-                <span>₹6,000–₹7,000 in student transactions</span>
-              </li>
-              <li className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#079B70]" />
-                <span>Professors also started purchasing</span>
-              </li>
-            </ul>
-          </div>
-
-          {/* Stage 4: Version 2 */}
-          <div className="rounded-2xl border border-indigo-200/80 bg-indigo-50/45 p-5">
-            <span className="font-mono text-[11px] font-bold text-[#4035D8]">04 // VERSION 2</span>
-            <h4 className="mt-2 font-display text-base font-bold text-[#111C43]">
-              Refined &amp; Smarter
-            </h4>
-            <ul className="mt-2.5 space-y-1.5 text-xs text-[#111C43]">
-              <li>• Cleaner and more modern UI</li>
-              <li>• Improved colors and overall experience</li>
-              <li>• Updated logo and branding</li>
-              <li>• Smoother performance</li>
-              <li>• In-house AI assistant without third-party APIs</li>
-            </ul>
-          </div>
-        </div>
-      </motion.div>
-
-      {/* =====================================================
-          4. TECHNICAL INNOVATION ("Built Beyond the Basics") + INFRASTRUCTURE
+          3. TECHNICAL INNOVATION ("Built Beyond the Basics") + INFRASTRUCTURE
       ====================================================== */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         {/* Built Beyond the Basics */}
